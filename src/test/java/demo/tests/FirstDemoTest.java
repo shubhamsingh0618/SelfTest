@@ -12,7 +12,7 @@ public class FirstDemoTest {
 	   
      RemoteWebDriver driver=new ChromeDriver();
      driver.get("https://www.google.com/");
-     driver.findElement(By.className("gLFyf")).sendKeys("Hello");
+     driver.findElement(By.className("gLFyf")).sendKeys("Hello ht");
     
      driver.close();
    }
