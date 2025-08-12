@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-12T09:55:04 IST" name="Surefire suite" finished-at="2025-08-12T09:55:14 IST" duration-ms="10435">
+    <groups>
+    </groups>
+    <test started-at="2025-08-12T09:55:04 IST" name="Surefire test" finished-at="2025-08-12T09:55:14 IST" duration-ms="10435">
+      <class name="demo.tests.FirstDemoTest">
+        <test-method signature="TestGoogle()[pri:0, instance:demo.tests.FirstDemoTest@5ccddd20]" started-at="2025-08-12T09:55:04 IST" name="TestGoogle" finished-at="2025-08-12T09:55:14 IST" duration-ms="10329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestGoogle -->
+      </class> <!-- demo.tests.FirstDemoTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
